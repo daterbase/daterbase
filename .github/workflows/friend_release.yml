@@ -1,13 +1,13 @@
 # 친구용 PC 설치 파일만 이 공개 저장소 릴리스로 옮겨 둠 (옛 PC 자동 업데이트 주소 유지).
 # 개인용 설치 파일(Daterbase-Setup*)은 절대 올리지 않음.
+# 11-30 04 카드 '멈추기 (14시에만 옮김)': 개인용에만 낸 판(0.9.58)이 저절로 넘어가서 30분 예약 실행을 뺌.
+#   이제 메인 개발 (3)이 14시 차례에 tag를 정해 손으로 돌려요(workflow_dispatch).
 name: friend-release
 # 11-13: 손으로 돌리는 걸 잊어서 친구용이 0.9.28에 멈춰 있었음 → 30분마다 개인용 저장소 최신 릴리스를 보고 없으면 저절로 옮겨요.
 on:
   workflow_dispatch:
     inputs:
       tag: { description: "릴리스 태그 (예: pc-v0.9.17, 비우면 최신)", required: false }
-  schedule:
-    - cron: "*/30 * * * *"
 permissions:
   contents: write
 jobs:
