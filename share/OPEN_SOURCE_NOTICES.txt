@@ -16,14 +16,15 @@ Daterbase uses the following open source software and fonts.
 - onnxruntime-web 1.20.1 — MIT — Copyright (c) Microsoft Corporation
 - Transformers.js 3.5.1 — Apache License 2.0 — Copyright Hugging Face
 - tesseract.js 5.1.1 (Tesseract OCR, 언어 데이터 포함) — Apache License 2.0 — Copyright tesseract.js contributors / Google
+- paddleocr.js 1.2.1 (PaddleOCR 글자 인식 실행기) — MIT — Copyright (c) paddleocr.js contributors (X3ZvaWQ)
+- PaddleOCR PP-OCRv5 모델 (글자 자리 찾기·한국어 읽기, snowfluke/ppu-paddle-ocr-models로 받음) — Apache License 2.0 — Copyright PaddlePaddle Authors
 - anime-seg 모델 (skytnt) — Apache License 2.0 — Copyright skytnt
 - Leaflet 1.9.4 — BSD 2-Clause — Copyright (c) 2010-2023, Volodymyr Agafonkin; Copyright (c) 2010-2011, CloudMade
 - MapLibre GL JS 4.7.1 — BSD 3-Clause — Copyright (c) 2023, MapLibre contributors; Copyright (c) 2014-2020, Mapbox
 - maplibre-gl-leaflet 0.1.3 — ISC License — Copyright (c) maplibre-gl-leaflet contributors
 - 지도 자료 / Map data — © OpenStreetMap contributors (Open Database License), 지도 모양 OpenFreeMap. 지도 위에도 표시합니다.
 - three.js r128 + OrbitControls (공방 3D 보기, 개인용) — MIT — Copyright © 2010-2021 three.js authors
-- Lucide 아이콘 — ISC License — Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
-- Phosphor Icons (물건·칸 그림) — MIT — Copyright (c) 2023 Phosphor Icons
+- Phosphor Icons (살림 물건 그림을 이 그림에 대고 다시 그림) — MIT — Copyright (c) 2023 Phosphor Icons
 - Fluent Emoji (Microsoft, @lobehub/fluent-emoji-flat 1.1.0로 불러옴) — MIT — Copyright (c) Microsoft Corporation
 - Electron (PC 프로그램) — MIT — Copyright (c) Electron contributors, Copyright (c) 2013-2020 GitHub Inc.
   Chromium 및 포함 구성 요소의 라이선스는 설치 폴더의 LICENSES.chromium.html에 있습니다.
@@ -36,6 +37,9 @@ Daterbase uses the following open source software and fonts.
 - Fusion Pixel Font (fusion-pixel-12px-proportional-sc) — Copyright (c) 2022, TakWolf (https://github.com/TakWolf/fusion-pixel-font)
 - GNU Unifont — Copyright (c) 1998-2024 Roman Czyborra, Paul Hardy and Unifont contributors (OFL 1.1로 사용 / used under OFL 1.1)
 - Google Fonts에서 불러오는 글꼴: Anton, Archivo, Archivo Black, Bagel Fat One, Black And White Picture, Bricolage Grotesque, Courier Prime, Cutive Mono, Do Hyeon, Gaegu, Gowun Batang, Grandiflora One, Hahmlet, IBM Plex Sans KR, Inter, JetBrains Mono, Libre Barcode 39, Moirai One, Montserrat Subrayada, Mr Dafoe, Nanum Brush Script, Nanum Gothic Coding, Nanum Myeongjo, Nanum Pen Script, Noto Serif KR, Oswald, Space Mono, VT323 — 각 저작권자, SIL Open Font License 1.1
+
+[글꼴 / Fonts] — 저작권자 자체 라이선스 / Author's own license
+- HS활공굴림 (HS Hwalgong Gulim) — Copyright 토끼네활자공장 (https://noonnu.cc/font_page/2014). 개인·상업 무료, 수정·재배포 가능, 글꼴 자체 판매 금지. / Free for personal and commercial use; modification and redistribution allowed; selling the font itself is prohibited.
 
 ================================================================
 MIT License
@@ -349,7 +353,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
    limitations under the License.
 
 ================================================================
-ISC License (Lucide, maplibre-gl-leaflet)
+ISC License (maplibre-gl-leaflet)
 
 Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
 
